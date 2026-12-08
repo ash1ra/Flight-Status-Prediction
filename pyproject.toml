@@ -1,0 +1,10 @@
+[project]
+name = "flight-status-prediction"
+version = "1.0.0"
+description = "Flight Status Prediction — Data Science Project"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.ruff]
+line-length = 100
